@@ -1,0 +1,13 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# Local notes and environment files (never commit credentials)
+DB details.txt
+.env
+*.env
+pgpass.conf
+
+# Claude Code personal settings (project-shared settings.json is fine to commit)
+.claude/settings.local.json

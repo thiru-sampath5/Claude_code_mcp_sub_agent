@@ -1,0 +1,9 @@
+[project]
+name = "notes-db-mcp"
+version = "0.1.0"
+description = "Minimal read-only MCP server for the local 'notes' Postgres database"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp==2.3.0",
+    "psycopg[binary]==3.3.10",
+]

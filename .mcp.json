@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notes-db": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--directory", "mcp_server", "server.py"],
+      "env": {
+        "DATABASE_URI": "postgresql://claude_ro@localhost:5432/notes"
+      }
+    }
+  }
+}
